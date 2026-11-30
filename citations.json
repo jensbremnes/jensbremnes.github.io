@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-11-24T15:49:46",
-  "total_citations": 164,
+  "fetched_at": "2026-11-30T16:50:57",
+  "total_citations": 166,
   "h_index": 8,
   "papers": [
     {
@@ -9,14 +9,14 @@
       "matched_html_title": "A Bayesian approach to supervisory risk control of AUVs applied to under-ice operations"
     },
     {
+      "scholar_title": "Remote operation of marine robotic systems and next-generation multi-purpose control rooms",
+      "citations": 25,
+      "matched_html_title": "Remote operation of marine robotic systems and next-generation multi-purpose control rooms"
+    },
+    {
       "scholar_title": "Online risk modeling of autonomous marine systems: Case study of autonomous operations under sea ice",
       "citations": 25,
       "matched_html_title": "Online risk modeling of autonomous marine systems: Case study of autonomous operations under sea ice"
-    },
-    {
-      "scholar_title": "Remote operation of marine robotic systems and next-generation multi-purpose control rooms",
-      "citations": 24,
-      "matched_html_title": "Remote operation of marine robotic systems and next-generation multi-purpose control rooms"
     },
     {
       "scholar_title": "Intelligent risk-based under-ice altitude control for autonomous underwater vehicles",
@@ -50,7 +50,7 @@
     },
     {
       "scholar_title": "Evaluating the effect of risk metrics for supporting operational decision-making by autonomous surface vehicles",
-      "citations": 5,
+      "citations": 6,
       "matched_html_title": "Evaluating the effect of risk metrics for supporting operational decision-making by autonomous surface vehicles"
     },
     {
